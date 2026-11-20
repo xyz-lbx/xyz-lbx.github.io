@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#152737">
+    <title>Privacy Policy | Solpylon Ring</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --navy: #152737;
+            --navy-deep: #0b1724;
+            --ink: #243244;
+            --muted: #536071;
+            --gold: #c49b55;
+            --gold-light: #efdaa8;
+            --teal: #145953;
+            --paper: #fffefa;
+            --ground: #f2eee6;
+            --rule: #e2dacb;
+            font: 100%/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: var(--ground);
+            color: var(--ink);
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        body { margin: 0; }
+        a { color: var(--teal); text-underline-offset: .16em; overflow-wrap: anywhere; }
+        a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+        .skip {
+            position: absolute;
+            inset: .75rem auto auto .75rem;
+            transform: translateY(-200%);
+            padding: .4rem .7rem;
+            background: var(--paper);
+            z-index: 2;
+        }
+        .skip:focus { transform: none; }
+        .masthead {
+            color: var(--paper);
+            background: linear-gradient(110deg, var(--navy-deep), var(--navy));
+            border-bottom: 3px solid var(--gold);
+        }
+        .masthead-inner, .page, .site-footer {
+            width: min(100% - 2.25rem, 70rem);
+            margin-inline: auto;
+        }
+        .masthead-inner { padding-block: 1.5rem 2.7rem; }
+        .brand {
+            margin: 0;
+            color: var(--gold-light);
+            font: 600 1.1rem/1.2 Georgia, serif;
+            letter-spacing: .04em;
+        }
+        .top-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin-top: 1rem; }
+        .top-nav a {
+            display: inline-block;
+            color: #e0e5eb;
+            text-decoration: none;
+            font-size: .875rem;
+            padding: .18rem 0;
+            border-bottom: 1px solid transparent;
+        }
+        .top-nav a:hover, .top-nav [aria-current="page"] { color: var(--gold-light); border-color: var(--gold); }
+        h1, h2 { font-family: Georgia, "Times New Roman", serif; }
+        h1 {
+            margin: 1.65rem 0 0;
+            font-size: clamp(2rem, 4.5vw, 3.7rem);
+            line-height: 1.1;
+            letter-spacing: -.035em;
+            text-wrap: balance;
+        }
+        .page {
+            display: grid;
+            align-items: start;
+            gap: clamp(1rem, 3vw, 2rem);
+            grid-template-columns: minmax(0, 1fr);
+            padding-block: clamp(1rem, 3vw, 2.5rem);
+        }
+        .toc, article {
+            background: var(--paper);
+            border: 1px solid var(--rule);
+            border-radius: .65rem;
+        }
+        .toc { padding: 1rem 1.15rem; }
+        .toc summary { cursor: pointer; font-size: .875rem; font-weight: 700; color: var(--navy); }
+        .toc ul { list-style: none; margin: .8rem 0 0; padding: 0; }
+        .toc li + li { margin-top: .4rem; }
+        .toc a { display: block; font-size: .85rem; line-height: 1.45; }
+        article {
+            padding: clamp(1.1rem, 4vw, 2.65rem);
+            min-width: 0;
+        }
+        article p, article ul, article ol { margin: 0 0 .95em; }
+        article > p:first-child { font-size: 1.08rem; color: var(--navy); }
+        article ul, article ol { padding-inline-start: 1.3rem; }
+        article li + li { margin-top: .4em; }
+        article li::marker { color: var(--teal); }
+        article section { border-top: 1px solid var(--rule); margin-top: 1.6rem; padding-top: 1.45rem; scroll-margin-top: 1rem; }
+        article section > :last-child { margin-bottom: 0; }
+        h2 {
+            color: var(--navy);
+            font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+            line-height: 1.3;
+            margin: 0 0 .7em;
+        }
+        .email { font-family: ui-monospace, SFMono-Regular, monospace; font-size: .95em; }
+        .site-footer { padding: 0 0 2rem; color: var(--muted); font-size: .85rem; }
+        @media (min-width: 58rem) {
+            .page { grid-template-columns: minmax(12rem, 14rem) minmax(0, 1fr); }
+            .toc { position: sticky; top: 1.25rem; max-height: calc(100vh - 2.5rem); overflow: auto; }
+        }
+        @media print {
+            .top-nav, .toc, .skip { display: none; }
+            .masthead, :root, article { background: #fff; color: #000; }
+            .brand { color: #000; }
+            .page { display: block; }
+            article { border: none; padding-inline: 0; }
+            h2 { break-after: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <p class="brand">Solpylon Ring</p>
+        <nav class="top-nav" aria-label="Legal pages">
+          <a href="privacy.html" aria-current="page">Privacy Policy</a>
+          <a href="terms-of-service.html">Terms of Service</a>
+        </nav>
+        <h1 id="page-title">Privacy Policy</h1>
+      </div>
+    </header>
+    <main class="page" id="main" aria-labelledby="page-title">
+      <details class="toc">
+        <summary>On this page</summary>
+        <ul>
+          <li><a href="#1-information-we-collect">1. Information We Collect</a></li>
+          <li><a href="#2-how-we-use-your-information">2. How We Use Your Information</a></li>
+          <li><a href="#3-sharing-of-your-information">3. Sharing of Your Information</a></li>
+          <li><a href="#4-legal-basis-for-data-processing">4. Legal Basis for Data Processing</a></li>
+          <li><a href="#5-international-data-transfers">5. International Data Transfers</a></li>
+          <li><a href="#6-your-rights-regarding-your-information">6. Your Rights Regarding Your Information</a></li>
+          <li><a href="#7-specific-provisions-for-eu-eea-uk-and-swiss-users">7. Specific Provisions for EU/EEA, UK, and Swiss Users</a></li>
+          <li><a href="#8-data-and-security">8. Data and Security</a></li>
+          <li><a href="#9-children-s-privacy">9. Children’s Privacy</a></li>
+          <li><a href="#10-contact-us">10. Contact Us</a></li>
+        </ul>
+      </details>
+      <article aria-labelledby="page-title">
+        <p>This Privacy Policy outlines our commitment to protecting the privacy of users ("you" or "users") of the <strong>Solpylon Ring</strong> mobile application (hereinafter referred to as the "App" or "Service"). By downloading, installing, or using the App, you acknowledge that you have read, understood, and agreed to the collection, use, and disclosure of your information in accordance with the terms set forth herein. We reserve the right to update this Policy periodically, and we encourage you to review it regularly for any changes.</p>
+        <section id="1-information-we-collect" aria-labelledby="1-information-we-collect-title">
+          <h2 id="1-information-we-collect-title">1. Information We Collect</h2>
+          <p>The information we gather is based on your interactions with the App, your privacy settings, and the features you actively use. We only collect data necessary to deliver, secure, and improve the core gameplay and related functions of the Service.</p>
+          <ul>
+          <li><strong>Technical and Device Data:</strong> SDK/API/JS version, browser type (if web access is used), internet service provider (ISP), IP address, operating system (iOS/Android), usage timestamp, App identifier, App version, distribution channel (App Store, Google Play), unique device identifiers (IDFA for iOS, GAID for Android, MAC address, IMEI), device model, manufacturer, OS version, session start/end times, language, time zone, network status (WiFi/cellular), storage status, memory usage, and battery level.</li>
+          <li><strong>Gameplay and Usage Data:</strong> Records related to game progress, level completion, in-game actions, feature usage frequency, crash logs, and error reports. This data helps stabilize performance and improve game experience.</li>
+          <li><strong>Voluntary User-Provided Information:</strong> If you register or log in via Google, Apple ID, or email, we may collect your email address, display name, and profile picture. This information is used only for account authentication, cloud save of game progress (if enabled), and support communication.</li>
+          </ul>
+        </section>
+        <section id="2-how-we-use-your-information" aria-labelledby="2-how-we-use-your-information-title">
+          <h2 id="2-how-we-use-your-information-title">2. How We Use Your Information</h2>
+          <p>We use collected information only to operate and improve the Solpylon Ring service. We never use your data for unrelated purposes without your explicit consent.</p>
+          <ul>
+          <li><strong>Core Service Delivery:</strong> Process gameplay actions, save game preferences, maintain game stability, and support cloud save synchronization (if you enable it).</li>
+          <li><strong>Performance and Stability:</strong> Diagnose crashes, fix bugs, optimize game performance, and enhance compatibility across devices.</li>
+          <li><strong>Personalized Advertising (if applicable):</strong> Show relevant ads through trusted partners (AdMob, Unity Ads, IronSource) based on device and usage data. You may withdraw consent at any time.</li>
+          <li><strong>Communication:</strong> Send important updates about features, security fixes, or policy changes, and respond to your customer support inquiries.</li>
+          </ul>
+        </section>
+        <section id="3-sharing-of-your-information" aria-labelledby="3-sharing-of-your-information-title">
+          <h2 id="3-sharing-of-your-information-title">3. Sharing of Your Information</h2>
+          <p>We do not sell, rent, or lease your personal information to third parties for commercial or marketing purposes without your consent.</p>
+          <ul>
+          <li><strong>Trusted Service Providers:</strong> Share limited data with partners who assist in operations (cloud storage, analytics, crash reporting, ad serving). These parties are bound by strict data protection contracts.</li>
+          <li><strong>Legal Compliance:</strong> Disclose information if required by law, regulation, court order, or government request. We share only the minimum necessary data.</li>
+          <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or asset sale, your information may be transferred. The new entity will be bound by this Privacy Policy.</li>
+          </ul>
+        </section>
+        <section id="4-legal-basis-for-data-processing" aria-labelledby="4-legal-basis-for-data-processing-title">
+          <h2 id="4-legal-basis-for-data-processing-title">4. Legal Basis for Data Processing</h2>
+          <p>We process your personal information on the following lawful bases:</p>
+          <ul>
+          <li><strong>Performance of a Contract:</strong> To provide the gameplay and related services you request.</li>
+          <li><strong>Legitimate Interests:</strong> To maintain service security, troubleshoot errors, prevent fraud, and improve functionality – without overriding your privacy rights.</li>
+          <li><strong>Consent:</strong> For personalized advertising, optional cloud save, or other optional features you explicitly approve.</li>
+          <li><strong>Legal Compliance:</strong> To meet tax, accounting, or regulatory obligations.</li>
+          </ul>
+          <p>Some features (such as cloud save) may require you to provide personal information; you may still use basic local gameplay if you decline.</p>
+        </section>
+        <section id="5-international-data-transfers" aria-labelledby="5-international-data-transfers-title">
+          <h2 id="5-international-data-transfers-title">5. International Data Transfers</h2>
+          <p>Your information may be transferred to our affiliated teams or third-party service providers in other countries. These countries may have different data protection laws. We implement appropriate safeguards, including encrypted transmission, signed data processing agreements, and GDPR Standard Contractual Clauses (where applicable) to protect your data during cross-border transfers.</p>
+        </section>
+        <section id="6-your-rights-regarding-your-information" aria-labelledby="6-your-rights-regarding-your-information-title">
+          <h2 id="6-your-rights-regarding-your-information-title">6. Your Rights Regarding Your Information</h2>
+          <p>Under applicable data protection laws, you have the right to:</p>
+          <ul>
+          <li><strong>Access and Correction:</strong> Request access to or correction of your personal data.</li>
+          <li><strong>Deletion and Restriction:</strong> Request deletion of your account and data, or request restriction of processing.</li>
+          <li><strong>Data Portability:</strong> Receive your personal data in a structured, machine-readable format (where technically possible).</li>
+          <li><strong>Withdraw Consent:</strong> Withdraw any previously given consent (e.g., for ads or cloud save).</li>
+          <li><strong>Lodge a Complaint:</strong> File a complaint with a data protection authority if you believe your rights have been violated.</li>
+          </ul>
+          <p>We retain personal data only as long as needed to provide the Service or comply with legal requirements. Unneeded data is securely deleted or anonymized.</p>
+        </section>
+        <section id="7-specific-provisions-for-eu-eea-uk-and-swiss-users" aria-labelledby="7-specific-provisions-for-eu-eea-uk-and-swiss-users-title">
+          <h2 id="7-specific-provisions-for-eu-eea-uk-and-swiss-users-title">7. Specific Provisions for EU/EEA, UK, and Swiss Users</h2>
+          <p>This section applies to users in the European Economic Area, United Kingdom, and Switzerland. If any term conflicts with other sections, this section takes priority.</p>
+          <ul>
+          <li><strong>Location:</strong> We may detect your region via IP or self-reported country. If you hide your location, these terms may not apply.</li>
+          <li><strong>Access &amp; Correction:</strong> Contact us to request access or correction of your data. We may verify your identity first.</li>
+          <li><strong>Withdraw Consent:</strong> You may withdraw consent for ads or data processing via device settings or by contacting us.</li>
+          <li><strong>Erasure:</strong> We may delay or deny deletion only if required for service provision, legal obligations, or security reasons.</li>
+          <li><strong>Data Portability:</strong> We provide data in standard formats upon request where feasible.</li>
+          <li><strong>Complaints:</strong> You may submit a complaint to your local data protection authority.</li>
+          </ul>
+        </section>
+        <section id="8-data-and-security" aria-labelledby="8-data-and-security-title">
+          <h2 id="8-data-and-security-title">8. Data and Security</h2>
+          <p>We use strong industry-standard measures to protect your information:</p>
+          <ul>
+          <li><strong>Transmission Encryption:</strong> TLS 1.3 for all data sent between your device and our servers.</li>
+          <li><strong>Storage Encryption:</strong> AES-256 encryption for stored data.</li>
+          <li><strong>Access Control:</strong> Strict limits on employee or third-party access to personal data.</li>
+          <li><strong>Security Audits:</strong> Regular checks for vulnerabilities and prompt updates to address risks.</li>
+          </ul>
+          <p>No electronic system is fully invulnerable, but we maintain high standards to prevent unauthorized access, loss, or misuse.</p>
+        </section>
+        <section id="9-children-s-privacy" aria-labelledby="9-children-s-privacy-title">
+          <h2 id="9-children-s-privacy-title">9. Children’s Privacy</h2>
+          <p>The App is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected such data, we will delete it immediately.</p>
+        </section>
+        <section id="10-contact-us" aria-labelledby="10-contact-us-title">
+          <h2 id="10-contact-us-title">10. Contact Us</h2>
+          <p>If you have questions, requests, or complaints regarding this Privacy Policy, please contact us at:</p>
+          <p><strong class="email"><a href="mailto:kzncscmcw@outlook.com">kzncscmcw@outlook.com</a></strong></p>
+          <p>We will respond to your inquiry within 7–10 business days.</p>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">© 2026 Solpylon Ring. All rights reserved.</footer>
+</body>
+</html>

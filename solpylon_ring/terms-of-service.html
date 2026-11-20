@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#152737">
+    <title>Terms of Service | Solpylon Ring</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --navy: #152737;
+            --navy-deep: #0b1724;
+            --ink: #243244;
+            --muted: #536071;
+            --gold: #c49b55;
+            --gold-light: #efdaa8;
+            --teal: #145953;
+            --paper: #fffefa;
+            --ground: #f2eee6;
+            --rule: #e2dacb;
+            font: 100%/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: var(--ground);
+            color: var(--ink);
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        body { margin: 0; }
+        a { color: var(--teal); text-underline-offset: .16em; overflow-wrap: anywhere; }
+        a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+        .skip {
+            position: absolute;
+            inset: .75rem auto auto .75rem;
+            transform: translateY(-200%);
+            padding: .4rem .7rem;
+            background: var(--paper);
+            z-index: 2;
+        }
+        .skip:focus { transform: none; }
+        .masthead {
+            color: var(--paper);
+            background: linear-gradient(110deg, var(--navy-deep), var(--navy));
+            border-bottom: 3px solid var(--gold);
+        }
+        .masthead-inner, .page, .site-footer {
+            width: min(100% - 2.25rem, 70rem);
+            margin-inline: auto;
+        }
+        .masthead-inner { padding-block: 1.5rem 2.7rem; }
+        .brand {
+            margin: 0;
+            color: var(--gold-light);
+            font: 600 1.1rem/1.2 Georgia, serif;
+            letter-spacing: .04em;
+        }
+        .top-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin-top: 1rem; }
+        .top-nav a {
+            display: inline-block;
+            color: #e0e5eb;
+            text-decoration: none;
+            font-size: .875rem;
+            padding: .18rem 0;
+            border-bottom: 1px solid transparent;
+        }
+        .top-nav a:hover, .top-nav [aria-current="page"] { color: var(--gold-light); border-color: var(--gold); }
+        h1, h2 { font-family: Georgia, "Times New Roman", serif; }
+        h1 {
+            margin: 1.65rem 0 0;
+            font-size: clamp(2rem, 4.5vw, 3.7rem);
+            line-height: 1.1;
+            letter-spacing: -.035em;
+            text-wrap: balance;
+        }
+        .page {
+            display: grid;
+            align-items: start;
+            gap: clamp(1rem, 3vw, 2rem);
+            grid-template-columns: minmax(0, 1fr);
+            padding-block: clamp(1rem, 3vw, 2.5rem);
+        }
+        .toc, article {
+            background: var(--paper);
+            border: 1px solid var(--rule);
+            border-radius: .65rem;
+        }
+        .toc { padding: 1rem 1.15rem; }
+        .toc summary { cursor: pointer; font-size: .875rem; font-weight: 700; color: var(--navy); }
+        .toc ul { list-style: none; margin: .8rem 0 0; padding: 0; }
+        .toc li + li { margin-top: .4rem; }
+        .toc a { display: block; font-size: .85rem; line-height: 1.45; }
+        article {
+            padding: clamp(1.1rem, 4vw, 2.65rem);
+            min-width: 0;
+        }
+        article p, article ul, article ol { margin: 0 0 .95em; }
+        article > p:first-child { font-size: 1.08rem; color: var(--navy); }
+        article ul, article ol { padding-inline-start: 1.3rem; }
+        article li + li { margin-top: .4em; }
+        article li::marker { color: var(--teal); }
+        article section { border-top: 1px solid var(--rule); margin-top: 1.6rem; padding-top: 1.45rem; scroll-margin-top: 1rem; }
+        article section > :last-child { margin-bottom: 0; }
+        h2 {
+            color: var(--navy);
+            font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+            line-height: 1.3;
+            margin: 0 0 .7em;
+        }
+        .email { font-family: ui-monospace, SFMono-Regular, monospace; font-size: .95em; }
+        .site-footer { padding: 0 0 2rem; color: var(--muted); font-size: .85rem; }
+        @media (min-width: 58rem) {
+            .page { grid-template-columns: minmax(12rem, 14rem) minmax(0, 1fr); }
+            .toc { position: sticky; top: 1.25rem; max-height: calc(100vh - 2.5rem); overflow: auto; }
+        }
+        @media print {
+            .top-nav, .toc, .skip { display: none; }
+            .masthead, :root, article { background: #fff; color: #000; }
+            .brand { color: #000; }
+            .page { display: block; }
+            article { border: none; padding-inline: 0; }
+            h2 { break-after: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <p class="brand">Solpylon Ring</p>
+        <nav class="top-nav" aria-label="Legal pages">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms-of-service.html" aria-current="page">Terms of Service</a>
+        </nav>
+        <h1 id="page-title">Terms of Service</h1>
+      </div>
+    </header>
+    <main class="page" id="main" aria-labelledby="page-title">
+      <details class="toc">
+        <summary>On this page</summary>
+        <ul>
+          <li><a href="#1-third-party-services-and-external-links">1. Third-Party Services and External Links</a></li>
+          <li><a href="#2-account-management-and-service-suspension">2. Account Management and Service Suspension</a></li>
+          <li><a href="#3-prohibited-behaviors">3. Prohibited Behaviors</a></li>
+          <li><a href="#4-user-responsibilities">4. User Responsibilities</a></li>
+          <li><a href="#5-data-collection-and-usage">5. Data Collection and Usage</a></li>
+          <li><a href="#6-indemnification">6. Indemnification</a></li>
+          <li><a href="#7-limitation-of-liability">7. Limitation of Liability</a></li>
+          <li><a href="#8-disclaimer-of-warranties">8. Disclaimer of Warranties</a></li>
+          <li><a href="#9-governing-law-and-dispute-resolution">9. Governing Law and Dispute Resolution</a></li>
+          <li><a href="#10-changes-to-terms">10. Changes to Terms</a></li>
+          <li><a href="#11-contact-information">11. Contact Information</a></li>
+        </ul>
+      </details>
+      <article aria-labelledby="page-title">
+        <p>Please carefully read these Terms of Service (“Terms”) before accessing, downloading, or using the mobile application <strong>Solpylon Ring</strong> (the “App” or “Service”) provided by <strong>Solpylon Ring</strong> (“we,” “us,” or “our”). Your access to and use of the Service are subject to your full acceptance of these Terms. If you do not agree to any part of these Terms, you must immediately stop using the Service.</p>
+        <section id="1-third-party-services-and-external-links" aria-labelledby="1-third-party-services-and-external-links-title">
+          <h2 id="1-third-party-services-and-external-links-title">1. Third-Party Services and External Links</h2>
+          <p>The Service may contain third-party components, including advertising modules, analytics tools, social sharing plugins, and payment gateways, as well as links to external websites or applications not owned or managed by Solpylon Ring. We do not control the content, security, privacy policies, or operations of any third-party services.</p>
+          <p>Your use of third-party services is voluntary and at your own risk. We disclaim all liability for any loss, damage, or harm caused by your use of third-party services. You are responsible for reviewing the terms and policies of any third-party services you access.</p>
+        </section>
+        <section id="2-account-management-and-service-suspension" aria-labelledby="2-account-management-and-service-suspension-title">
+          <h2 id="2-account-management-and-service-suspension-title">2. Account Management and Service Suspension</h2>
+          <p>We reserve the absolute right to suspend, restrict, or terminate your access to the Service at any time, with or without notice, if:</p>
+          <ul>
+          <li>You violate these Terms or <a href="privacy.html">our Privacy Policy</a>;</li>
+          <li>You engage in fraud, abuse, or illegal behavior;</li>
+          <li>We need to perform technical maintenance, fix security issues, or comply with legal requirements.</li>
+          </ul>
+          <p>After termination or suspension, you must stop using the Service and delete all copies of the App. Sections related to intellectual property, indemnification, liability, disclaimers, and dispute resolution will remain in effect.</p>
+        </section>
+        <section id="3-prohibited-behaviors" aria-labelledby="3-prohibited-behaviors-title">
+          <h2 id="3-prohibited-behaviors-title">3. Prohibited Behaviors</h2>
+          <p>You agree not to do any of the following when using the Service:</p>
+          <ul>
+          <li>Violate any applicable local, national, or international laws or regulations;</li>
+          <li>Interfere with, damage, or overload the Service’s servers, networks, or systems;</li>
+          <li>Reverse-engineer, decompile, modify, or copy the App or its source code without permission;</li>
+          <li>Create fake, duplicate, or unauthorized accounts;</li>
+          <li>Use cheats, hacks, bots, scripts, or automated tools to manipulate gameplay, rewards, or rankings;</li>
+          <li>Exploit bugs, glitches, or vulnerabilities to gain unfair advantages;</li>
+          <li>Send spam, malware, harmful content, or harassing messages;</li>
+          <li>Harass, threaten, or discriminate against other users;</li>
+          <li>Sell, trade, or transfer your account or in-app items without our written approval.</li>
+          </ul>
+          <p>Violations may result in account suspension, permanent ban, loss of in-app assets, or legal action.</p>
+        </section>
+        <section id="4-user-responsibilities" aria-labelledby="4-user-responsibilities-title">
+          <h2 id="4-user-responsibilities-title">4. User Responsibilities</h2>
+          <p>You agree to:</p>
+          <ul>
+          <li>Keep your account login information secure and notify us immediately of unauthorized use;</li>
+          <li>Provide true, accurate, and up-to-date account information;</li>
+          <li>Use the Service only for personal, non-commercial entertainment;</li>
+          <li>Respect all intellectual property rights of Solpylon Ring and third parties;</li>
+          <li>Cooperate with our investigations of potential violations.</li>
+          </ul>
+          <p>We may monitor user activity to prevent abuse. If violations are found, we may restrict features, revoke rewards, or block device identifiers.</p>
+        </section>
+        <section id="5-data-collection-and-usage" aria-labelledby="5-data-collection-and-usage-title">
+          <h2 id="5-data-collection-and-usage-title">5. Data Collection and Usage</h2>
+          <p>When you use the Service, we may collect personal and non-personal information, such as your email, device data, and usage statistics. By using the Service, you consent to our collection and use of data as described in <a href="privacy.html">our Privacy Policy</a>.</p>
+          <p>We use your information only to operate, improve, and secure the Service. We will not share your personal data with third parties except:</p>
+          <ul>
+          <li>To provide requested features;</li>
+          <li>To comply with legal obligations;</li>
+          <li>With your explicit consent;</li>
+          <li>In connection with a corporate transaction.</li>
+          </ul>
+        </section>
+        <section id="6-indemnification" aria-labelledby="6-indemnification-title">
+          <h2 id="6-indemnification-title">6. Indemnification</h2>
+          <p>You agree to defend, indemnify, and hold harmless Solpylon Ring, its officers, employees, and partners from any claims, damages, losses, or expenses (including legal fees) arising from:</p>
+          <ul>
+          <li>Your use or misuse of the Service;</li>
+          <li>Your violation of these Terms;</li>
+          <li>Your infringement of third-party rights.</li>
+          </ul>
+        </section>
+        <section id="7-limitation-of-liability" aria-labelledby="7-limitation-of-liability-title">
+          <h2 id="7-limitation-of-liability-title">7. Limitation of Liability</h2>
+          <p>To the fullest extent permitted by law, Solpylon Ring will not be liable for any direct, indirect, incidental, special, or consequential damages, including loss of data, profits, or goodwill, arising from:</p>
+          <ul>
+          <li>Service interruptions or errors;</li>
+          <li>Third-party actions or security breaches;</li>
+          <li>Loss of in-app progress, items, or rewards;</li>
+          <li>Your reliance on information from the Service.</li>
+          </ul>
+          <p>This limitation applies even if we have been advised of the possibility of such damages.</p>
+        </section>
+        <section id="8-disclaimer-of-warranties" aria-labelledby="8-disclaimer-of-warranties-title">
+          <h2 id="8-disclaimer-of-warranties-title">8. Disclaimer of Warranties</h2>
+          <p>The Service is provided “as is” and “as available” without warranties of any kind, express or implied. We disclaim all warranties, including merchantability, fitness for a particular purpose, and non-infringement.</p>
+          <p>We do not warrant that the Service will be uninterrupted, error-free, secure, or compatible with all devices. You use the Service at your own risk.</p>
+        </section>
+        <section id="9-governing-law-and-dispute-resolution" aria-labelledby="9-governing-law-and-dispute-resolution-title">
+          <h2 id="9-governing-law-and-dispute-resolution-title">9. Governing Law and Dispute Resolution</h2>
+          <p>These Terms are governed by the laws of the State of Arizona, United States, excluding conflict of law rules.</p>
+          <p>Any dispute shall first be resolved through good-faith negotiation. If unresolved within 45 days, the dispute shall be settled by binding arbitration in Phoenix, Arizona, in accordance with AAA Commercial Arbitration Rules. The arbitration will be conducted in English.</p>
+          <p>You and Solpylon Ring waive the right to a jury trial and class-action proceedings.</p>
+        </section>
+        <section id="10-changes-to-terms" aria-labelledby="10-changes-to-terms-title">
+          <h2 id="10-changes-to-terms-title">10. Changes to Terms</h2>
+          <p>We may update these Terms from time to time. For material changes, we will notify you at least 30 days in advance via in-app notice or email. Your continued use of the Service after the effective date constitutes acceptance of the updated Terms.</p>
+          <p>The latest version of the Terms will be available in the App at all times.</p>
+        </section>
+        <section id="11-contact-information" aria-labelledby="11-contact-information-title">
+          <h2 id="11-contact-information-title">11. Contact Information</h2>
+          <p>If you have questions or requests regarding these Terms, please contact us at:</p>
+          <p><strong class="email"><a href="mailto:kzncscmcw@outlook.com">kzncscmcw@outlook.com</a></strong></p>
+          <p>We will respond to your inquiry within 10 business days.</p>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">© 2026 Solpylon Ring. All rights reserved.</footer>
+</body>
+</html>
